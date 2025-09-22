@@ -10,3 +10,4 @@ Conversiones
 Elementos de estructura
 Operadores: comparación, lógica, control
  
+1) instalar node js
